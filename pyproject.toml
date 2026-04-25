@@ -1,0 +1,26 @@
+[project]
+name = "lingbot-map-mlx"
+version = "0.1.0"
+description = "LingBot-Map ported to Apple MLX for 3D reconstruction on Apple Silicon"
+requires-python = ">= 3.10"
+dependencies = [
+    "mlx",
+    "numpy",
+    "Pillow",
+    "tqdm",
+    "huggingface_hub",
+    "einops",
+    "scipy",
+    "opencv-python",
+]
+
+[project.optional-dependencies]
+vis = ["viser>=0.2.23", "trimesh", "matplotlib"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lingbot_map*"]

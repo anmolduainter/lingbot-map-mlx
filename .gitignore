@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.so
+.eggs/
+.DS_Store
+checkpoints/
+*.MOV
+*.pdf
+# Exclude large videos except demo assets
+*.mp4
+!assets/*.mp4
+example/
+frames_ios/
+skyseg.onnx
+CLAUDE.md
+.claude/
+.agents/
